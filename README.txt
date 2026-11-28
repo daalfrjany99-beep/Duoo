@@ -1,3 +1,3 @@
-كل الملفات في مستوى واحد عشان ترفعها من النقال مرة وحدة.
-ارفع كل الملفات (index.html وstyle.css وconfig.js وmain.js والصور) في مستودع GitHub، ثم Settings > Pages > Branch: main > Save.
-لتعديل أي معلومة: افتح config.js.
+كل الملفات في مستوى واحد. ارفعيها كلها في GitHub (Add file > Upload files) ثم Settings > Pages.
+لتعديل المعلومات: config.js. لتفعيل (دليل الخدمات / الهيكل / الملفات) املئي SITE.guides وSITE.org وSITE.files في آخر config.js.
+الترجمة الإنجليزية في SITE.en داخل config.js، راجعيها مع الديوان.

@@ -40,3 +40,53 @@ const SITE = {
     {q:"كيف نتواصل مع الديوان؟", a:"بالاتصال على الرقم +218 91 528 0798 أو بالبريد e@civil-service.gov.ly، أو من نموذج التواصل في هذه الصفحة."}
   ]
 };
+
+// ===== مميزات إضافية =====
+SITE.facebook = "https://www.facebook.com/p/%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-61551226828202/";
+
+// دليل الخدمات: لو فاضي القسم يختفي. مثال للتعبئة:
+// {service:"اسم الخدمة", docs:["ورقة 1","ورقة 2"], steps:["خطوة 1","خطوة 2"]}
+SITE.guides = [];
+
+// الهيكل التنظيمي: لو فاضي القسم يختفي. مثال:
+// [{title:"رئيس الديوان", name:"صالح إبراهيم كركرة الفرجاني", children:[{title:"إدارة ...", name:"", children:[]}]}]
+SITE.org = [];
+
+// النماذج والملفات: ضعي الملف في نفس المستودع واكتبي اسمه. مثال: {name:"نموذج طلب", file:"form1.pdf"}
+SITE.files = [];
+
+// ===== النسخة الإنجليزية (راجعيها مع الديوان قبل العرض) =====
+SITE.en = {
+  title: "Civil Service Ministry Office – Eastern Region",
+  about: "The Civil Service Ministry Office for the Eastern Region is a branch of the Ministry of Civil Service, based in Benghazi Municipality. It follows up on employment affairs for public bodies in the Eastern Region, including approving staffing structures and completing employment release procedures.",
+  directorName: "Salah Ibrahim Karkara Al-Furjani",
+  directorTitle: "Head of the Civil Service Ministry Office, Eastern Region",
+  address: "Al-Sabri, opposite Al-Wahda Bank, Benghazi, Libya",
+  hours: "From 9:00 AM to 2:00 PM",
+  credit: "Design & development: Doaa Faraj Al-Furjani – Programming trainee",
+  timeline: [
+    {y:"2021", t:"Ministerial Decision No. 126 established the Ministry's branch for the Eastern Region, based in Benghazi."},
+    {y:"Today", t:"The Office approves staffing structures for public bodies and follows up on employment releases in the region."}
+  ],
+  departments: [
+    {name:"Employment Releases", desc:"Completing and following up on employment and financial releases for staff in the Eastern Region's municipalities."},
+    {name:"Staffing Structures", desc:"Approving and handing over staffing structures for public bodies."},
+    {name:"Employment Inspection", desc:"Monitoring compliance with employment procedures in administrative units."},
+    {name:"Surplus Staff & Reassignment", desc:"Resolving surplus staffing cases and reassigning employees in coordination with the Ministry."},
+    {name:"Appointments & Contracts", desc:"Following up on employment contracts and appointment decisions in coordination with the Ministry."},
+    {name:"City Civil Service Offices", desc:"Supervising civil service offices in the region's cities and following up on their needs."}
+  ],
+  news: [
+    {t:"Office reviews latest on the employment-release file with the Releases Committee", d:"A meeting on releases in the health and education sectors and other public sectors, and progress rates.", date:"January 2026"},
+    {t:"Workshop on Regulation (418) for work discipline in the health sector", d:"Organized by the Office with legal experts and heads of personnel departments in health institutions.", date:"22 April 2026"},
+    {t:"House of Representatives Speaker urges speeding up employment releases", d:"A meeting with the Office head covered releases, staffing structures and employment inspection.", date:"October 2026"},
+    {t:"Office head honored by the Supreme Council of Libyan Elders", d:"A delegation visited the Office and honored it for addressing delays in releases; the number of released employees was reported as 40,000.", date:"25 September 2025"},
+    {t:"Health-sector staff in Benghazi included in financial releases", d:"Announcement of the decision assigning staff of hospitals and medical centers under Decision No. (307).", date:"2 June 2025"},
+    {t:"Office hands over staffing structure to Benghazi Teaching Eye Hospital", d:"The approved structure was handed over after the Minister of Civil Service approved it.", date:""}
+  ],
+  faq: [
+    {q:"Where is the Office located?", a:"In Benghazi, Al-Sabri area, opposite Al-Wahda Bank."},
+    {q:"What does the Office do?", a:"It follows up on employment affairs for public bodies in the Eastern Region, including approving staffing structures and completing employment releases."},
+    {q:"How can I contact the Office?", a:"Call +218 91 528 0798, email e@civil-service.gov.ly, or use the contact form on this page."}
+  ]
+};

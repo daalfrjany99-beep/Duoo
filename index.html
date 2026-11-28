@@ -10,93 +10,119 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="ticker"><b data-en="Latest news">آخر الأخبار</b><div class="tk"><div id="tkTrack"></div></div></div>
 <header class="top">
-  <a class="brand" href="#top"><img class="lg" src="logo.jpg" alt="شعار الديوان">ديوان الخدمة المدنية <small>المنطقة الشرقية</small></a>
-  <button id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button>
+  <a class="brand" href="#top"><img class="lg" src="logo.jpg" alt="شعار الديوان"><span data-en="Civil Service Office">ديوان الخدمة المدنية</span> <small data-en="Eastern Region">المنطقة الشرقية</small></a>
+  <span class="tools"><button id="langBtn" aria-label="Language">EN</button><button id="themeBtn" aria-label="الوضع الليلي">◐</button><button id="menuBtn" aria-label="القائمة" aria-expanded="false">☰</button></span>
   <nav id="nav">
-    <a href="#about">عن الديوان</a><a href="#director">الإدارة</a><a href="#departments">الأقسام</a><a href="#news">الأخبار</a><a href="#gallery">الصور</a><a href="#faq">أسئلة شائعة</a><a href="#location">الموقع</a><a href="#contact">تواصل معنا</a>
+    <a href="#about" data-en="About">عن الديوان</a><a href="#director" data-en="Leadership">الإدارة</a><a href="#departments" data-en="Departments">الأقسام</a><a href="#guides" id="navGuides" data-en="Service guide">دليل الخدمات</a><a href="#news" data-en="News">الأخبار</a><a href="#gallery" id="navGal" data-en="Photos">الصور</a><a href="#faq" data-en="FAQ">أسئلة شائعة</a><a href="#location" data-en="Location">الموقع</a><a href="#contact" data-en="Contact">تواصل معنا</a>
   </nav>
 </header>
 
 <section class="hero" id="top">
   <div class="hero-text">
-    <h1>ديوان وزارة الخدمة المدنية<br>بالمنطقة الشرقية</h1>
-    <p>الشؤون الوظيفية لموظفي المنطقة الشرقية في مكان واحد، من مقرّنا في مدينة بنغازي.</p>
-    <a class="btn" href="#contact">تواصل معنا</a> <a class="btn ghost" href="#departments">خدماتنا</a>
+    <h1 data-en="Civil Service Ministry Office<br>Eastern Region">ديوان وزارة الخدمة المدنية<br>بالمنطقة الشرقية</h1>
+    <p data-en="Employment affairs for the Eastern Region in one place, from our office in Benghazi.">الشؤون الوظيفية لموظفي المنطقة الشرقية في مكان واحد، من مقرّنا في مدينة بنغازي.</p>
+    <a class="btn" href="#contact" data-en="Contact us">تواصل معنا</a> <a class="btn ghost" href="#departments" data-en="Our services">خدماتنا</a>
   </div>
-  <img src="diwan.jpg" id="diwanImg" alt="مبنى الديوان">
+  <img src="diwan.jpg" alt="مبنى الديوان">
 </section>
 
 <main>
 <section id="about">
-  <h2>عن الديوان</h2>
+  <h2 data-en="About the Office">عن الديوان</h2>
   <p id="aboutText"></p>
   <div class="stats">
-    <div><b id="empCount"></b><span>عدد الموظفين</span></div>
-    <div><b id="deptCount">0</b><span>قسم وخدمة</span></div>
-    <div><b id="sinceYear"></b><span>سنة إنشاء الفرع</span></div>
+    <div><b id="empCount"></b><span data-en="Employees">عدد الموظفين</span></div>
+    <div><b id="deptCount">0</b><span data-en="Departments & services">قسم وخدمة</span></div>
+    <div><b id="sinceYear"></b><span data-en="Branch established">سنة إنشاء الفرع</span></div>
   </div>
-  <h3 class="sub">مسيرة الفرع</h3>
+  <h3 class="sub" data-en="Our journey">مسيرة الفرع</h3>
   <ol class="timeline" id="timeline"></ol>
 </section>
 
 <section id="director">
-  <h2>رئيس الديوان</h2>
+  <h2 data-en="Head of the Office">رئيس الديوان</h2>
   <div class="director">
-    <img src="logo.jpg" id="dirImg" alt="صورة رئيس الديوان" hidden>
+    <img src="logo.jpg" id="dirImg" alt="" hidden>
     <div><h3 id="dirName"></h3><p id="dirTitle"></p></div>
   </div>
 </section>
 
+<section id="org">
+  <h2 data-en="Organization chart">الهيكل التنظيمي</h2>
+  <div id="orgTree"></div>
+</section>
+
 <section id="departments">
-  <h2>الأقسام والخدمات</h2>
-  <input id="deptSearch" type="search" placeholder="ابحث عن خدمة…" aria-label="ابحث عن خدمة">
+  <h2 data-en="Departments & services">الأقسام والخدمات</h2>
+  <input id="deptSearch" type="search" placeholder="ابحث عن خدمة…" data-en-ph="Search for a service…" aria-label="search">
   <div class="grid" id="deptGrid"></div>
-  <p id="noDept" hidden>ما لقينا خدمة بهذا الاسم.</p>
+  <p id="noDept" hidden data-en="No matching service.">ما لقينا خدمة بهذا الاسم.</p>
+</section>
+
+<section id="guides">
+  <h2 data-en="Service guide">دليل الخدمات</h2>
+  <div id="guideList"></div>
+</section>
+
+<section id="downloads">
+  <h2 data-en="Forms & downloads">النماذج والملفات</h2>
+  <div class="grid" id="fileGrid"></div>
 </section>
 
 <section id="news">
-  <h2>أخبار الديوان</h2>
+  <h2 data-en="Office news">أخبار الديوان</h2>
   <div class="grid" id="newsGrid"></div>
 </section>
 
 <section id="gallery">
-  <h2>صور من الديوان</h2>
+  <h2 data-en="Photos">صور من الديوان</h2>
   <div class="gal" id="galGrid"></div>
 </section>
 
 <section id="faq">
-  <h2>أسئلة شائعة</h2>
+  <h2 data-en="Frequently asked questions">أسئلة شائعة</h2>
   <div id="faqList"></div>
 </section>
 
 <section id="location">
-  <h2>موقعنا</h2>
+  <h2 data-en="Our location">موقعنا</h2>
   <p id="addr"></p>
   <p id="hours"></p>
-  <iframe title="خريطة موقع الديوان" loading="lazy" id="mapFrame"></iframe>
-  <a class="btn alt" id="mapLink" target="_blank" rel="noopener">افتح في خرائط جوجل</a>
+  <iframe title="map" loading="lazy" id="mapFrame"></iframe>
+  <a class="btn alt" id="mapLink" target="_blank" rel="noopener" data-en="Open in Google Maps">افتح في خرائط جوجل</a>
 </section>
 
 <section id="contact">
-  <h2>تواصل معنا</h2>
+  <h2 data-en="Contact us">تواصل معنا</h2>
   <div class="contact">
-    <a id="phoneLink"><span>اتصل بنا</span><b id="phoneText" dir="ltr"></b></a>
-    <a id="mailLink"><span>راسلنا على البريد</span><b id="mailText" dir="ltr"></b></a>
-    <a id="siteLink" target="_blank" rel="noopener"><span>الموقع الرسمي للوزارة</span><b id="siteText" dir="ltr"></b></a>
+    <a id="phoneLink"><span data-en="Call us">اتصل بنا</span><b id="phoneText" dir="ltr"></b></a>
+    <a id="mailLink"><span data-en="Email us">راسلنا على البريد</span><b id="mailText" dir="ltr"></b></a>
+    <a id="siteLink" target="_blank" rel="noopener"><span data-en="Ministry website">الموقع الرسمي للوزارة</span><b id="siteText" dir="ltr"></b></a>
+    <a id="fbLink" target="_blank" rel="noopener"><span data-en="Our Facebook page">صفحتنا في فيسبوك</span><b data-en="Visit the page">زيارة الصفحة</b></a>
   </div>
   <form id="form" class="form">
-    <h3>أرسل لنا رسالة</h3>
-    <input id="fName" placeholder="الاسم" required>
-    <input id="fSubj" placeholder="الموضوع" required>
-    <textarea id="fMsg" rows="4" placeholder="رسالتك" required></textarea>
-    <button class="btn" type="submit">إرسال عبر البريد</button>
+    <h3 data-en="Send us a message">أرسل لنا رسالة</h3>
+    <select id="fType" aria-label="type"><option value="رسالة" data-en="Message">رسالة</option><option value="شكوى" data-en="Complaint">شكوى</option><option value="مقترح" data-en="Suggestion">مقترح</option></select>
+    <input id="fName" placeholder="الاسم" data-en-ph="Your name" required>
+    <input id="fPhone" placeholder="رقم الهاتف (اختياري)" data-en-ph="Phone number (optional)" dir="auto">
+    <input id="fSubj" placeholder="الموضوع" data-en-ph="Subject" required>
+    <textarea id="fMsg" rows="4" placeholder="رسالتك" data-en-ph="Your message" required></textarea>
+    <button class="btn" type="submit" data-en="Send by email">إرسال عبر البريد</button>
   </form>
+  <div class="qrbox" id="qrBox" hidden>
+    <h3 data-en="Scan to open this site">امسح الرمز لفتح الموقع</h3>
+    <div id="qr"></div>
+    <button class="btn alt" id="qrDl" type="button" data-en="Download QR code">تحميل الرمز</button>
+  </div>
 </section>
 </main>
-<footer><div>© ديوان وزارة الخدمة المدنية – المنطقة الشرقية</div><div id="credit"></div></footer>
-<button id="toTop" aria-label="للأعلى" hidden>↑</button>
+<footer><div>© <span data-en="Civil Service Ministry Office – Eastern Region">ديوان وزارة الخدمة المدنية – المنطقة الشرقية</span></div><div id="credit"></div></footer>
+<div class="fab"><a id="fabCall" data-en="Call">اتصل بنا</a><a id="fabMap" target="_blank" rel="noopener" data-en="Location">الموقع</a><button id="fabShare" data-en="Share">مشاركة</button></div>
+<button id="toTop" aria-label="top" hidden>↑</button>
 <div id="lb" hidden><img alt=""></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script src="config.js"></script>
 <script src="main.js"></script>
 </body>

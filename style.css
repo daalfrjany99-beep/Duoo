@@ -77,11 +77,11 @@ footer{display:flex;flex-direction:column;gap:.2rem}
 #themeBtn{background:none;border:1px solid #5b7a98;color:#fff;font-size:1.2rem;padding:.1rem .6rem;border-radius:4px;cursor:pointer}
 .ticker{background:var(--red);color:#1b1304;display:flex;align-items:center;overflow:hidden;font-size:.9rem}
 .ticker b{background:#0c3a66;color:#fff;padding:.35rem .8rem;white-space:nowrap}
-.tk{overflow:hidden;flex:1}
-#tkTrack{display:inline-block;white-space:nowrap;padding:.35rem 0;animation:tk 60s linear infinite}
+.tk{overflow:hidden;flex:1;direction:ltr}
+#tkTrack{display:inline-block;white-space:nowrap;padding:.35rem 0 .35rem 100%;animation:tk 55s linear infinite}
 #tkTrack a{color:#1b1304;text-decoration:none;margin:0 1.5rem}
-#tkTrack:hover{animation-play-state:paused}
-@keyframes tk{from{transform:translateX(-100%)}to{transform:translateX(100vw)}}
+@media(hover:hover){#tkTrack:hover{animation-play-state:paused}}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-100%)}}
 .fab{display:none}
 @media(max-width:720px){
  .fab{display:flex;position:fixed;bottom:0;right:0;left:0;z-index:6;background:var(--ink);gap:1px}
